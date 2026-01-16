@@ -17,7 +17,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-w -s" -o /quicklynks-api ./cmd/api
 
 # --- Final Stage ---
-FROM alpine:3.19
+FROM alpine:3.23.2
 
 WORKDIR /
 
